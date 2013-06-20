@@ -4,4 +4,6 @@
 
 [[Multiple-Probes]]
 
+[[StatisticsProbe]]
 
+[[StatisticsProbes]]

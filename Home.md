@@ -18,4 +18,5 @@ The backbone of this repository is found in the Probe folder that contains C++ i
 
 The last two are intended only for turbulence simulations.
 
-Other than that
+Other than that there are some convenience functions and classes in the python file _Probe.py_. The most important is the class _StructuredGrid_, which can be used to set probes in a 2D slice or a 3D box. 
+* [[StructuredGrid]]

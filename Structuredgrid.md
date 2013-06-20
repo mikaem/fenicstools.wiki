@@ -16,11 +16,14 @@ N  = [5, 4, 3]                                 # number of points in each direct
 sl = StructuredGrid(V, N, origin, vectors, dL)
 sl(s0)     # probe once
 sl(s0)     # probe once more
-sl.tovtk(0, filename="dump_scalar.vtk")
-sl.toh5(0, 1, 'dump_scalar.h5')
+sl.tovtk(0, filename="dump_scalar.vtk")   # dump first snapshot to vtk
+sl.toh5(0, 1, 'dump_scalar.h5')           # dump first snapshot to HDF5 format
 ```
-Opening the file "dump_scalar.vtk" in [ParaView](http://www.paraview.org) it can be plotted as shown:
+Opening the file "dump_scalar.vtk" in [ParaView](http://www.paraview.org) it can be plotted as shown here:
 
 <p align="center">
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/cube_wired.png" alt="Cube from StructuredGrid"/>
 </p>
+
+The HDF5 format can be used by [Voluviz](http://rapporter.ffi.no/rapporter/2002/03449.pdf) - a 3D volume visualization software developed at the [Norwegian Defence Research Establishment](http://www.ffi.no)
+ 

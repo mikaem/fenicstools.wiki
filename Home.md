@@ -4,4 +4,4 @@ The fenicstools repository contains postprocessing tools for the [FEniCS](fenics
 
 ![csf_sliced](https://raw.github.com/mikaem/fenicstools/master/figs/csf_sliced2.png)
 
-Alternatively you can also extract data for a 3D box for some interesting part of you geometry.
+Alternatively you can also extract data for a 3D box for some interesting part of you geometry. The data can still be dumped to vtk and visualized using, e.g., [ParaView](paraview.org).

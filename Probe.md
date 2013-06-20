@@ -44,15 +44,14 @@ probe[10]              # Get value of probe evaluation number 10
 probe.get_probe_sub(0) # Get an array containing all values (equal to p)
 ```
 
-The _Probe_ class works for a _MixedSpace_ as well
+The _Probe_ class works for any _MixedSpace_ as well
 ```python
 W = VectorFunctionSpace(mesh, 'CG', 1)
 w = interpolate(Expression(("sin(x[0]*pi)", "cos(x[1]*pi)")), W)
 probeW = Probe(x, W)
 probeW(w)
 probeW[0]                # returns (sin(0.2*pi), cos(0.4*pi))
-probeW(w)
+probeW(w)                # One more evaluation
 probeW.get_probe_sub(0)  # Get the values for the 1st subspace W[0] (sin(0.2*pi), sin(0.2*pi))
 probeW.get_probe_sub(1)  # Get the values for the 2nd subspace W[1] (cos(0.4*pi), cos(0.4*pi))
 ```
-If you have more positions that you want to compute, just add them

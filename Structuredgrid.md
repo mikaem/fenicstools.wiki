@@ -1,4 +1,4 @@
-The _StructuredGrid_ class can be used to set probes in a 2D slice of a 3D (or 2D) geometry - or it can be used to set probes in a 3D box in some interesting part of the simulated geometry. We consider first a simple UnitCubeMesh and extract information from a box in the center that extends 0.5 units in all three directions:
+The _StructuredGrid_ class can be used to set probes in a 2D slice of a 3D (or 2D) geometry - or it can be used to set probes in a 3D box for some interesting part of the simulated geometry. We consider first a simple UnitCubeMesh and extract information from a box in the center that extends 0.5 units in all three directions:
 ```python
 mesh = UnitCubeMesh(10, 10, 10)
 V = FunctionSpace(mesh, 'CG', 1)

@@ -37,6 +37,7 @@ p = zeros(1000)
 for i in range(1000):
     p[i] = u(x)
 ```
+
 The solution from evaluation number _10_, or all the solutions, can be retrieved using
 ```python
 probe[10]             # Get value of probe evaluation number 10

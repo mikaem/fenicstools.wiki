@@ -2,6 +2,6 @@
 
 [[Single-Probe]]
 
-[[Multiple-probes]]
+[[Multiple-Probes]]
 
 

@@ -2,6 +2,7 @@ The _StructuredGrid_ class can be used to set probes in a 2D slice of a 3D (or 2
 ```python
 mesh = UnitCubeMesh(10, 10, 10)
 V = FunctionSpace(mesh, 'CG', 1)
+s0 = interpolate(Expression('exp(-(pow(x[0]-0.5, 2)+pow(x[1]-0.5, 2)+pow(x[2]-0.5, 2)))'), V)
 
 # Set the parameters for a 3D structured grid
 origin = [0.25, 0.25, 0.25]                    # origin of 3D box
@@ -9,7 +10,7 @@ vectors = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]    # coordinate vectors
 dL = [0.5, 0.5, 0.5]                           # extent of vectors in all directions
 N  = [5, 4, 3]                                 # number of points in each direction
     
-# Test scalar first
+# Create an instance of the StructuredGrid class, probe and dump results
 sl = StructuredGrid(V, N, origin, vectors, dL)
 sl(s0)     # probe once
 sl(s0)     # probe once more

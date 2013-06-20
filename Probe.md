@@ -25,4 +25,6 @@ from fenicstools import *
 probe = Probe(x, V)
 probe(u)
 ```
+The difference from `u(x)` is that computing the probe value again now is much cheaper than before because the Probe class precomputes everything required to probe the _Function_ in position _x_.
+
 If you have more positions that you want to compute, just add them

@@ -25,6 +25,17 @@ from fenicstools import *
 probe = Probe(x, V)
 probe(u)
 ```
-The difference from `u(x)` becomes apparent only when you you want to recompute the probe value many times, for example in a time series solution. Recomputing the probe value again is much cheaper using the Probe class because everything required to probe the _Function_ in position _x_ is precomputed and stored in the class.
+The difference from `u(x)` becomes apparent only when you you want to recompute the probe value many times, for example in a time series solution. Recomputing the probe value again is much cheaper using the Probe class because everything required to probe the _Function_ in position _x_ is precomputed and stored in the class. One would then simply do:
+```python
+for i in range(1000):
+    probe(u)
+```
+whereas the regular _dolfin_ eval would have to
+```python
+from numpy import zeros
+p = zeros(1000)
+for i in range(1000):
+    p[i] = u(x)
+```
 
 If you have more positions that you want to compute, just add them

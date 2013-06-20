@@ -3,6 +3,7 @@ The fenicstools repository contains some data processing tools that can be used 
 * Probes
 * StatisticsProbe
 * StatisticsProbes
+
 The last two are intended only for turbulence simulations.
  
 A Probe class contains all the information that is required to _eval_ a _Function_ in the same position as many times as you like. Here is a code snippet to illustrate how it works. Create first some solution in the shape of a dolfin _Function_:
@@ -18,4 +19,10 @@ from numpy import array
 x = array([0.2, 0.3])
 p = u(x)
 ```
-
+The same can be accomplished using the Probe class.
+```python
+from fenicstools import *
+probe = Probe(x, V)
+probe(u)
+```
+If you have more positions that you want to compute, just add them

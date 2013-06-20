@@ -25,6 +25,6 @@ from fenicstools import *
 probe = Probe(x, V)
 probe(u)
 ```
-The difference from `u(x)` is that computing the probe value again now is much cheaper than before because the Probe class precomputes everything required to probe the _Function_ in position _x_.
+The difference from `u(x)` becomes apparent only when you you want to recompute the probe value many times, for example in a time series solution. Recomputing the probe value again is much cheaper using the Probe class because everything required to probe the _Function_ in position _x_ is precomputed and stored in the class.
 
 If you have more positions that you want to compute, just add them

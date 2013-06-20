@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Probing-a-dolfin-Function]]
+[[Single-Probe]]
 
 [[Multiple-probes]]
 

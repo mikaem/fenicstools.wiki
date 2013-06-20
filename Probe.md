@@ -44,7 +44,7 @@ probe[10]              # Get value of probe evaluation number 10
 probe.get_probe_sub(0) # Get an array containing all values (equal to p)
 ```
 
-The _Probe_ class works for _MixedSpace_s as well
+The _Probe_ class works for a _MixedSpace_ as well
 ```python
 W = VectorFunctionSpace(mesh, 'CG', 1)
 w = interpolate(Expression(("sin(x[0]*pi)", "cos(x[1]*pi)")), W)

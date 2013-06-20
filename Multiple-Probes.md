@@ -10,6 +10,10 @@ The _probes_ object can be iterated over
 ```python
 for i, probe in probes:
     print i, probe
+```
+
+And the results can be retained collectively
+```python
 probes(u); probes(u)
 probes.array()   # return array of all probes at all times (Here a (3, 2) matrix)
 probes.array(1)  # return array of all probes at time instance 1 (Here a vector of length 3)

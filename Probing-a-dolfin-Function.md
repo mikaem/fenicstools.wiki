@@ -1,12 +1,4 @@
-The fenicstools repository contains some data processing tools that can be used with [FEniCS](fenicsproject.org). The tools have mainly been developed to be used for large scale simulations of turbulence. The Probe folder contains 4 classes
-* Probe
-* Probes
-* StatisticsProbe
-* StatisticsProbes
-
-The last two are intended only for turbulence simulations.
- 
-A Probe class contains all the information that is required to _eval_ a _Function_ in the same position as many times as you like. Here is a code snippet to illustrate how it works. Create first some solution in the shape of a dolfin _Function_:
+ A _Probe_ class contains all the information that is required to _eval_ a _Function_ in the same position as many times as you like. Here is a code snippet to illustrate how it works. Create first some solution in the shape of a dolfin _Function_:
 ```python
 from dolfin import *
 mesh = UnitSquare(10, 10)

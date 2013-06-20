@@ -16,7 +16,7 @@ u = interpolate(Expression("sin(x[0]*pi)*cos(x[1]*pi)"), V)
 Now to compute the value of _u_ at a position _x=(0.2, 0.3)_ one might do:
 ```python
 from numpy import array
-x = array([0.2, 0.3])
+x = array([0.2, 0.4])
 p = u(x)
 ```
 The same can be accomplished using the Probe class.
@@ -50,7 +50,9 @@ W = VectorFunctionSpace(mesh, 'CG', 1)
 w = interpolate(Expression(("sin(x[0]*pi)", "cos(x[1]*pi)")), W)
 probeW = Probe(x, W)
 probeW(w)
-probeW.get_probe_sub(0)  # Get the values for the 1st subspace W[0]
-probeW.get_probe_sub(1)  # Get the values for the 2nd subspace W[1]
+probeW[0]                # returns (sin(0.2*pi), cos(0.4*pi))
+probeW(w)
+probeW.get_probe_sub(0)  # Get the values for the 1st subspace W[0] (sin(0.2*pi), sin(0.2*pi))
+probeW.get_probe_sub(1)  # Get the values for the 2nd subspace W[1] (cos(0.4*pi), cos(0.4*pi))
 ```
 If you have more positions that you want to compute, just add them

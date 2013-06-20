@@ -1,0 +1,1 @@
+The _StructuredGrid_ class can be used to set probes in a 2D slice of a 3D (or 2D) geometry - or it can be used to set probes in a 3D box in some interesting part of the simulated geometry.

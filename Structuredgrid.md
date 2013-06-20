@@ -19,3 +19,6 @@ sl(s0)     # probe once more
 sl.tovtk(0, filename="dump_scalar.vtk")
 sl.toh5(0, 1, 'dump_scalar.h5')
 ```
+<p align="center">
+  <img src="https://raw.github.com/mikaem/fenicstools/master/figs/cube_wired.png" alt="Cube from StructuredGrid"/>
+</p>

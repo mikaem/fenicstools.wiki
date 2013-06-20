@@ -13,7 +13,7 @@ mesh = UnitSquare(10, 10)
 V = FunctionSpace(mesh, 'CG', 1)
 u = interpolate(Expression("sin(x[0]*pi)*cos(x[1]*pi)"), V)
 ```
-Now to compute the value of _u_ at a position `x=(0.2, 0.3)` one might do:
+Now to compute the value of _u_ at a position _x=(0.2, 0.3)_ one might do:
 ```python
 from numpy import array
 x = array([0.2, 0.3])
@@ -25,7 +25,7 @@ from fenicstools import *
 probe = Probe(x, V)
 probe(u)
 ```
-The difference from `u(x)` becomes apparent only when you you want to recompute the probe value many times, for example in a time series solution. Recomputing the probe value again is much cheaper using the Probe class because everything required to probe the _Function_ in position _x_ is precomputed and stored in the class. One would then simply do:
+The difference from _u(x)_ becomes apparent only when you you want to recompute the probe value many times, for example in a time series solution. Recomputing the probe value again is much cheaper using the Probe class because everything required to probe the _Function_ in position _x_ is precomputed and stored in the class. One would then simply do:
 ```python
 for i in range(1000):
     probe(u)

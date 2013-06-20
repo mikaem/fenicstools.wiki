@@ -4,5 +4,5 @@ The fenicstools repository contains postprocessing tools for the [FEniCS](fenics
 
 ![CSF flow](https://github.com/mikaem/fenicstools/blob/master/figs/csf_sliced.png)
 
-[[figs/csf_sliced.png]]
+![csf_sliced](https://f.cloud.github.com/assets/1677892/682235/747d66a8-d9c3-11e2-89c3-67a24473b7b0.png)
 

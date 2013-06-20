@@ -11,7 +11,7 @@ Alternatively you can also extract data for a 3D box for some interesting part o
 The tools in this repository have mainly been developed to be used for large scale simulations of fluid flow in general and especially turbulent flow. However, the tools should be applicable for all sort of simulations using the FEniCS problem solving environment. 
 
 The backbone of this repository is found in the Probe folder that contains C++ implementations of 4 classes called
-* [Probe]()
+* [Probe](https://github.com/mikaem/fenicstools/wiki/Single-Probe)
 * [[Probes]]
 * [[StatisticsProbe]]
 * [[StatisticsProbes]]

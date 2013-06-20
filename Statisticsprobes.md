@@ -1,0 +1,1 @@
+_StatisticsProbes_ sets a collection of instances of the _StatisticsProbe_ class. 

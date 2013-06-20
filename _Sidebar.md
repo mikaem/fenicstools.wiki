@@ -7,3 +7,5 @@
 [[StatisticsProbe]]
 
 [[StatisticsProbes]]
+
+[[StructuredGrid]]

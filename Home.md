@@ -12,7 +12,7 @@ The tools in this repository have mainly been developed to be used for large sca
 
 The backbone of this repository is found in the Probe folder that contains C++ implementations of 4 classes called
 * [Probe](https://github.com/mikaem/fenicstools/wiki/Single-Probe)
-* [[Probes]]
+* [Probes](https://github.com/mikaem/fenicstools/wiki/Multiple-Probes)
 * [[StatisticsProbe]]
 * [[StatisticsProbes]]
 

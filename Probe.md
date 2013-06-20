@@ -37,5 +37,12 @@ p = zeros(1000)
 for i in range(1000):
     p[i] = u(x)
 ```
+The solution from evaluation number _10_, or all the solutions, can be retrieved using
+```python
+probe[10]             # Get value of probe evaluation number 10
+probe.get_probe_sub() # Get an array containing all values (equal to p)
+``` 
+
+
 
 If you have more positions that you want to compute, just add them

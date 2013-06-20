@@ -5,3 +5,13 @@ The fenicstools repository contains postprocessing tools for the [FEniCS](fenics
 ![csf_sliced](https://raw.github.com/mikaem/fenicstools/master/figs/csf_sliced2.png)
 
 Alternatively you can also extract data for a 3D box for some interesting part of you geometry. The data can still be dumped to vtk and visualized using, e.g., [ParaView](http://www.paraview.org).
+
+The tools in this repository have mainly been developed to be used for large scale simulations of fluid flow in general and especially turbulent flow. However, the tools should be applicable for all sort of simulations using the FEniCS problem solving environment. 
+
+The backbone of this repository is found in the Probe folder that contains C++ implementations of 4 classes called
+* Probe
+* Probes
+* StatisticsProbe
+* StatisticsProbes
+
+The last two are intended only for turbulence simulations.

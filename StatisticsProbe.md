@@ -25,8 +25,8 @@ vectorprobe(u)
 ```
 The two probes do exactly the same thing. Each velocity component has two values. The first value is the average and the second is the latest snapshot
 ```python
-print vectorprobe[0]
-print vectorprobe[1]
+print vectorprobe[0]   # Average values
+print vectorprobe[1]   # Latest snapshot
 ```
 results in
 ```bash
@@ -35,3 +35,4 @@ results in
 [ 0.58778525  0.30901699  0.8660254   0.          0.          0.          0.
   0.          0.        ]
 ```
+The snapshot values are not stored for the Reynolds stress.

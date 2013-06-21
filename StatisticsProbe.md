@@ -18,3 +18,4 @@ u = interpolate(Expression(("sin(pi*x[0])", "cos(pi*x[1])", "cos(pi*x[2]/3.)")),
 segregatedprobe(u0, u1, u2)
 vectorprobe(u)
 ``` 
+The two probes do exactly the same thing.

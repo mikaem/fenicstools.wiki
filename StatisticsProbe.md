@@ -6,7 +6,6 @@ A _StatisticsProbe_ is used much like the _Probe_ class, but there are som signi
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/Tex2Img_1371822616.jpg" border="0" alt="Reynolds stress tensor"/>
 </p>
 
-allways has 2 values for each velocity component. The first value
 ```python
 mesh = UnitCubeMesh(10, 10, 10)
 V = FunctionSpace(mesh, 'CG', 1)
@@ -23,5 +22,8 @@ u = interpolate(Expression(("sin(pi*x[0])", "cos(pi*x[1])", "cos(pi*x[2]/3.)")),
 # Evaluate probes
 segregatedprobe(u0, u1, u2)
 vectorprobe(u)
-``` 
-The two probes do exactly the same thing. Statistics are sampled in 
+```
+The two probes do exactly the same thing. Each velocity component has two values. The first value is the average and the second is the latest snapshot
+```python
+z = vectorprobe[0]
+```

@@ -48,3 +48,12 @@ print vectorprobe[1]
 [ 0.29389263  0.1545085   0.4330127   0.          0.          0.          0.
   0.          0.        ]
 ```
+The first 9 values are the sum of the two samplings. To get the average one needs to divide by the number of evaluations
+```python
+print "Number of evals = ", vectorprobe.number_of_evaluations()
+print vectorprobe[0] / vectorprobe.number_of_evaluations()
+```
+```bash
+[ 0.44083894  0.23176275  0.64951905  0.21593219  0.05968219  0.46875
+  0.11352227  0.3181481   0.16726035]
+```

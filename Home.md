@@ -6,7 +6,7 @@ The fenicstools repository contains postprocessing tools for the [FEniCS](fenics
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/csf_sliced2.png" alt="CSF flow"/>
 </p>
 
-As evident from the figure data in the slice outside of the mesh is set to zero. Alternatively one may also extract data for a 3D box for some interesting part of you geometry. The data can still be dumped to vtk and visualized using, e.g., [ParaView](http://www.paraview.org). 
+As evident from the figure data in the slice outside of the mesh is set to zero. Alternatively one may also extract data for a 3D box for some interesting part of the geometry. The data can still be dumped to vtk and visualized using, e.g., [ParaView](http://www.paraview.org). 
 
 The tools in this repository have mainly been developed to be used for large scale simulations of fluid flow in general and especially turbulent flow. However, the tools should be applicable for all sort of simulations using the FEniCS problem solving environment. 
 

@@ -1,4 +1,4 @@
-The dolfin _project_ function can not handle projection from a _FunctionSpace_ in one mesh to a _FunctionSpace_ using a different mesh, at least not in parallel. Using the project_nonmatching_mesh function this is now possible
+The dolfin _project_ or _interpolate_ functions can not handle interpolation or projection from a _FunctionSpace_ in one mesh to a _FunctionSpace_ on a different mesh, at least not in parallel. Using the interpolate_nonmatching_mesh function this is now possible
 ```python
 mesh1 = UnitCubeMesh(16, 16, 16)
 V1 = FunctionSpace(mesh1, 'CG', 2)

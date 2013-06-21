@@ -16,7 +16,7 @@ The reular dolfin _interpolate_ routine can handle this same interpolation probl
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/vtk_interpolated.png" alt="Interpolate nonmatching mesh"/>
 </p>
 
-Interpolation from the small mesh onto the larger can not be handled by dolfin's _interpolate_. 
+Interpolation from the small mesh onto the larger can be handled by dolfin's _interpolate_ by setting parameters['allow_extrapolation'] = True. However, this will then extrapolate the solution from inside the small domain to the outside. Using interpolate_nonmatching_mesh the solution is simply set to zero outside the domain we are interpolating from:
 ```python
 u3 = interpolate_nonmatching_mesh(u2, V1)
 ```

@@ -2,7 +2,7 @@ _StatisticsProbe_ is a class that can be used to probe a position and for sampli
 
 A _StatisticsProbe_ is used much like the _Probe_ class, but there are som significant differences. A _StatisticsProbe_ assumes that it will evaluate a velocity vector with 3 components. It is only valid in 3D, bacause you cannot have a turbulent flow field in 2 dimensions. The probe collects statistics for all three velocity components + the Reynolds stress tensor
 
-<img src="http://latex.codecogs.com/svg.latex?{\overline{u_i'u_j'}}" border="0"/>
+<img src="http://www.sciweavers.org/download/Tex2Img_1371822616.jpg" border="0"/>
 
 allways has 2 values for each velocity component. The first value
 ```python

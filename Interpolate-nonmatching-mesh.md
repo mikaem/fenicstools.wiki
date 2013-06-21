@@ -10,9 +10,21 @@ x[:, :] = x[:, :] * 0.5 + 0.25
 V2 = FunctionSpace(mesh2, 'CG', 1)
 u2 = interpolate_nonmatching_mesh(u1, V2)
 ```
-This works in parallel as well. A ParaView plot of both _u1_ and _u2_ is shown below, where the colorscale has been reversed for the smaller mesh:
+The reular dolfin _interpolate_ routine can handle this same interpolation problem on one processor. However, with this routine here it works in parallel as well. A ParaView plot of both _u1_ and _u2_ is shown below, where the colorscale has been reversed for the smaller mesh:
 
 <p align="center">
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/vtk_interpolated.png" alt="Interpolate nonmatching mesh"/>
 </p>
+
+Interpolation from the small mesh onto the larger can not be handled by dolfin's _interpolate_. 
+```python
+u3 = interpolate_nonmatching_mesh(u2, V1)
+```
+leads to
+<p align="center">
+  <img src="https://raw.github.com/mikaem/fenicstools/master/figs/vtk_interpolated2.png" alt="Interpolate nonmatching mesh 2"/>
+</p>
+
+
+
 

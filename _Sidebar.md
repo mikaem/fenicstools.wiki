@@ -10,4 +10,4 @@
 
 [[StructuredGrid]]
 
-[[Interpolate_nonmatching_mesh]]
+[[Interpolate nonmatching mesh]]

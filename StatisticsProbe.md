@@ -4,18 +4,5 @@ A _StatisticsProbe_ is used much like the _Probe_ class, but there are som signi
 ```python
 mesh = UnitCubeMesh(10, 10, 10)
 V = FunctionSpace(mesh, 'CG', 1)
-VV = VectorFunctionSpace(mesh, 'CG', 1)
-x = array([0.2, 0.4])
-segregatedprobe = StatisticsProbe(x, V, True)
-vectorprobe = StatisticsProbe(x, VV, False)
-# Segregated velocity vector:
-u0 = interpolate(Expression("sin(pi*x[0])"), V)
-u1 = interpolate(Expression("cos(pi*x[1])"), V)
-u2 = interpolate(Expression("cos(pi*x[2]/3.)"), V)
-# Regular velocity vector
-u = interpolate(Expression(("sin(pi*x[0])", "cos(pi*x[1])", "cos(pi*x[2]/3.)")), VV)
-# Evaluate probes
-segregatedprobe(u0, u1, u2)
-vectorprobe(u)
 ``` 
 The two probes do exactly the same thing.

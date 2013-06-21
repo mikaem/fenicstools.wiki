@@ -10,7 +10,7 @@ x[:, :] = x[:, :] * 0.5 + 0.25
 V2 = FunctionSpace(mesh2, 'CG', 1)
 u2 = interpolate_nonmatching_mesh(u1, V2)
 ```
-This works in parallel as well. A ParaView plot of both _u1_ and _u2_ is shown below, where the colorscale has been reversed for the smaller mesh projected onto.
+This works in parallel as well. A ParaView plot of both _u1_ and _u2_ is shown below, where the colorscale has been reversed for the smaller mesh:
 
 <p align="center">
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/vtk_interpolated.png" alt="Interpolate nonmatching mesh"/>

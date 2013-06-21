@@ -25,7 +25,7 @@ Opening the file "dump_scalar.vtk" in [ParaView](http://www.paraview.org) it can
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/cube_wired.png" alt="Cube from StructuredGrid"/>
 </p>
 
-The HDF5 format can be used by [Voluviz](http://rapporter.ffi.no/rapporter/2002/03449.pdf) - a 3D volume visualization software developed at the [Norwegian Defence Research Establishment](http://www.ffi.no). Voluviz is a direct volume rendering application based on SGI's OpenGL Volumizer 2 and OpenGL. A snapshot of the sphere represented by the _Function_ _s0_ in "dump_scalar.h5" is shown here:
+The HDF5 format can be used by [Voluviz](http://rapporter.ffi.no/rapporter/2002/03449.pdf) - a 3D volume visualization software developed at the [Norwegian Defence Research Establishment](http://www.ffi.no). Voluviz is a direct volume rendering application based on SGI's OpenGL Volumizer 2 and OpenGL. A snapshot of the sphere represented by the _Function_ _s0_ in "dump_scalar.h5" is shown here with a subset:
 
 <p align="center">
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/cube_voluviz.jpg" alt="Cube from Voluviz"/>

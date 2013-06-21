@@ -25,10 +25,13 @@ vectorprobe(u)
 ```
 The two probes do exactly the same thing. Each velocity component has two values. The first value is the average and the second is the latest snapshot
 ```python
-z = vectorprobe[0]
-print z
+print vectorprobe[0]
+print vectorprobe[1]
 ```
+results in
 ```bash
-array([ 0.58778525,  0.30901699,  0.8660254 ,  0.3454915 ,  0.0954915 ,
-        0.75      ,  0.18163563,  0.50903696,  0.26761657])
+[ 0.58778525  0.30901699  0.8660254   0.3454915   0.0954915   0.75
+  0.18163563  0.50903696  0.26761657]
+[ 0.58778525  0.30901699  0.8660254   0.          0.          0.          0.
+  0.          0.        ]
 ```

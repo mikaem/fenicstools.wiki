@@ -31,5 +31,9 @@ The HDF5 format can be used by [Voluviz](http://rapporter.ffi.no/rapporter/2002/
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/cube_voluviz.jpg" alt="Cube from Voluviz"/>
 </p>
 
+By default the _StructuredGrid_ class uses the regular _Probes_. To set the class to use _StatisticsProbes_ instead one has to supply the keyword
+```python
+sl = StructuredGrid(V, N, origin, vectors, dL, statistics=True)
+```
 
  

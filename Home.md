@@ -8,7 +8,7 @@ The fenicstools repository contains postprocessing tools for the [FEniCS](fenics
 
 As evident from the figure data in the slice outside of the mesh is set to zero. Alternatively one may also extract data for a 3D box for some interesting part of the geometry. The data can still be dumped to vtk and visualized using, e.g., [ParaView](http://www.paraview.org). 
 
-The tools in this repository have mainly been developed to be used for large scale simulations of fluid flow in general and especially turbulent flow. However, the tools should be applicable for all sort of simulations using the FEniCS problem solving environment. 
+The tools in this repository have mainly been developed to be used for large scale simulations of fluid flow in general and especially turbulent flow. However, the tools should be applicable for all sorts of simulations using the FEniCS problem solving environment. 
 
 The backbone of this repository is found in the Probe folder that contains C++ implementations of 4 classes called
 * [Probe](https://github.com/mikaem/fenicstools/wiki/Single-Probe)
@@ -20,3 +20,4 @@ The last two are intended only for turbulence simulations.
 
 Other than that there are some convenience functions and classes in the python file _Probe.py_. The most important is the class _StructuredGrid_, which can be used to set probes in a 2D slice or a 3D box. 
 * [[StructuredGrid]]
+* [[project_nonmatching_mesh]]

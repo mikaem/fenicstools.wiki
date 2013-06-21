@@ -34,6 +34,9 @@ The HDF5 format can be used by [Voluviz](http://rapporter.ffi.no/rapporter/2002/
 By default the _StructuredGrid_ class uses the regular _Probes_. To set the class to use _StatisticsProbes_ instead one has to supply the keyword
 ```python
 sl = StructuredGrid(V, N, origin, vectors, dL, statistics=True)
+sl(u0, v0, w0)
+sl.tovtk(0, "dump_averages.vtk")          # Dump all average velocities and Reynolds stresses
+sl.tovtk(1, "dump_latest_snapshot.vtk")   # Only dump velocities
 ```
 
  

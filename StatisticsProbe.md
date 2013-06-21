@@ -35,4 +35,16 @@ results in
 [ 0.58778525  0.30901699  0.8660254   0.          0.          0.          0.
   0.          0.        ]
 ```
-The snapshot values are not stored for the Reynolds stress.
+The snapshot values are not stored for the Reynolds stress. If we modify the _Function_ and resample we obtain
+```python
+u.vector()._scale(0.5)
+vectorprobe(u)
+print vectorprobe[0]
+print vectorprobe[1]
+```
+```bash
+[ 0.88167788  0.46352549  1.29903811  0.43186438  0.11936438  0.9375
+  0.22704454  0.6362962   0.33452071]
+[ 0.29389263  0.1545085   0.4330127   0.          0.          0.          0.
+  0.          0.        ]
+```

@@ -12,3 +12,7 @@ u2 = interpolate_nonmatching_mesh(u1, V2)
 ```
 This works in parallel as well. A ParaView plot of both _u1_ and _u2_ is shown below, where the colorscale has been reversed for the smaller mesh projected onto.
 
+<p align="center">
+  <img src="https://raw.github.com/mikaem/fenicstools/master/figs/vtk_interpolated.png" alt="Interpolate nonmatching mesh"/>
+</p>
+

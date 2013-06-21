@@ -2,6 +2,7 @@ _StatisticsProbe_ is a class that can be used to probe a position and for sampli
 
 A _StatisticsProbe_ is used much like the _Probe_ class, but there are som significant differences
 ```python
+
 mesh = UnitCubeMesh(10, 10, 10)
 V = FunctionSpace(mesh, 'CG', 1)
 VV = VectorFunctionSpace(mesh, 'CG', 1)
@@ -20,4 +21,5 @@ u = interpolate(Expression(("sin(pi*x[0])", "cos(pi*x[1])", "cos(pi*x[2]/3.)")),
 # Evaluate probes
 segregatedprobe(u0, u1, u2)
 vectorprobe(u)
+
 ``` 

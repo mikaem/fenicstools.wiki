@@ -2,7 +2,7 @@
 
 [Single Probe](https://github.com/mikaem/fenicstools/wiki/Single-Probe)
 
-[Multiple-Probes](https://github.com/mikaem/fenicstools/wiki/Multiple-Probes)
+[Multiple Probes](https://github.com/mikaem/fenicstools/wiki/Multiple-Probes)
 
 [[StatisticsProbe]]
 

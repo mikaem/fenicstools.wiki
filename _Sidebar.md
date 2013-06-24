@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Single-Probe]]
+[Single Probe](https://github.com/mikaem/fenicstools/wiki/Single-Probe)
 
 [[Multiple-Probes]]
 

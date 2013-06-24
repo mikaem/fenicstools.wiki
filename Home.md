@@ -16,11 +16,11 @@ The backbone of this repository is found in the Probe folder that contains C++ i
 * [[StatisticsProbe]]
 * [[StatisticsProbes]]
 
-The last two are intended only for turbulence simulations. And don't worry, the classes are compiled automatically at runtime using [instant](https://bitbucket.org/fenics-project/instant). All you need to do to use it is to put the code on your PYTHONPATH and then import it
+The last two are intended only for turbulence simulations. And don't worry, the classes are compiled and linked automatically at runtime using [instant](https://bitbucket.org/fenics-project/instant). All you need to do to use it is to clone and then put the path to the repository on your PYTHONPATH. To import it:
 ```python
 from fenicstools import *
 ```
 
-Other than these classes there are some convenience functions and classes in the python file _Probe.py_. The most important is the class _StructuredGrid_, which can be used to set probes in a 2D slice or a 3D box. 
+Other than these classes there are some convenience functions and classes in the python file _Probe.py_. The most important is the class _StructuredGrid_, which can be used to set probes in a 2D slice or a 3D box. There is also a function for interpolating between nonmatching meshes.
 * [[StructuredGrid]]
 * [Interpolate_nonmatching_mesh](https://github.com/mikaem/fenicstools/wiki/Interpolate-nonmatching-mesh)

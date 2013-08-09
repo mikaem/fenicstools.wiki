@@ -1,6 +1,6 @@
-_StatisticsProbe_ is a class that can be used to probe a position and for sampling statistics. It is intended for use with turbulence simulations where one typically is interested in average velocites and covariances like the Reynolds stress tensor.
+`StatisticsProbe` is a class that can be used to probe a position and for sampling statistics. It is intended for use with turbulence simulations where one typically is interested in average velocites and covariances like the Reynolds stress tensor.
 
-A _StatisticsProbe_ is used much like the _Probe_ class, but there are som significant differences. A _StatisticsProbe_ assumes that it will evaluate a velocity vector with 3 components. It is only valid in 3D, bacause you cannot have a turbulent flow field in 2 dimensions. The probe collects statistics for all three velocity components + the Reynolds stress tensor:
+A `StatisticsProbe` is used much like the `Probe` class, but there are som significant differences. A `StatisticsProbe` assumes that it will evaluate a velocity vector with 3 components. It is only valid in 3D, bacause you cannot have a turbulent flow field in 2 dimensions. The probe collects statistics for all three velocity components + the Reynolds stress tensor:
 
 $$\overline{u_iú_j´} $$
 

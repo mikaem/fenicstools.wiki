@@ -1,28 +1,28 @@
- A _Probe_ class contains all the information that is required to _eval_ a _Function_ in the same position as many times as you like. Here is a code snippet to illustrate how it works. Create first some solution in the shape of a dolfin _Function_:
+ A `Probe` class contains all the information that is required to `eval` a `Function` in the same position as many times as you like. Here is a code snippet to illustrate how it works. Create first some solution in the shape of a dolfin `Function`:
 ```python
 from dolfin import *
 mesh = UnitSquare(10, 10)
 V = FunctionSpace(mesh, 'CG', 1)
 u = interpolate(Expression("sin(x[0]*pi)*cos(x[1]*pi)"), V)
 ```
-Now to compute the value of _u_ at a position _x=(0.2, 0.3)_ one might do:
+Now to compute the value of `u` at a position `x=(0.2, 0.3)` one might do:
 ```python
 from numpy import array
 x = array([0.2, 0.4])
 p = u(x)
 ```
-The same can be accomplished using the Probe class.
+The same can be accomplished using the `Probe` class.
 ```python
 from fenicstools import *
 probe = Probe(x, V)
 probe(u)
 ```
-The difference from _u(x)_ becomes apparent only when you you want to recompute the probe value many times, for example in a time series solution. Recomputing the probe value again is much cheaper using the Probe class because everything required to probe the _Function_ in position _x_ is precomputed and stored in the class. One would then simply do:
+The difference from `u(x)` becomes apparent only when you you want to recompute the probe value many times, for example in a time series solution. Recomputing the probe value again is much cheaper using the Probe class because everything required to probe the `Function` in position `x` is precomputed and stored in the class. One would then simply do:
 ```python
 for i in range(1000):
     probe(u)
 ```
-whereas the regular _dolfin_ eval would have to
+whereas the regular `dolfin` eval would have to
 ```python
 from numpy import zeros
 p = zeros(1000)
@@ -30,13 +30,13 @@ for i in range(1000):
     p[i] = u(x)
 ```
 
-The solution from evaluation number _10_, or all the solutions, can be retrieved using
+The solution from evaluation number 10, or all the solutions, can be retrieved using
 ```python
 probe[10]              # Get value of probe evaluation number 10
 probe.get_probe_sub(0) # Get an array containing all values (equal to p)
 ```
 
-The _Probe_ class works for any _MixedSpace_ as well
+The `Probe` class works for any `MixedSpace` as well
 ```python
 W = VectorFunctionSpace(mesh, 'CG', 1)
 w = interpolate(Expression(("sin(x[0]*pi)", "cos(x[1]*pi)")), W)

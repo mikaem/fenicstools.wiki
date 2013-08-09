@@ -37,7 +37,7 @@ results in
 ```
 The snapshot values are not stored for the Reynolds stress. The first three values in each list are for the three velocity components (u, v, w) and the next 6 are for (uu, vv, ww, uv, uw, vw).
 
-If we modify the _Function_ and resample we obtain
+If we modify the `Function` and resample we obtain
 ```python
 u.vector()._scale(0.5)
 vectorprobe(u)

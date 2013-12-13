@@ -26,3 +26,6 @@ Other than these classes there are some convenience functions and classes in the
 
 The module _Interpolation.py_ contains a function for interpolating between nonmatching meshes.
 * [Interpolate_nonmatching_mesh](https://github.com/mikaem/fenicstools/wiki/Interpolate-nonmatching-mesh)
+
+The module _WeightedGradient.py_ contains a function that computes a weighted gradient matrix
+ 

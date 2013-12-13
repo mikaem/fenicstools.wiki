@@ -28,4 +28,4 @@ The module _Interpolation.py_ contains a function for interpolating between nonm
 * [Interpolate_nonmatching_mesh](https://github.com/mikaem/fenicstools/wiki/Interpolate-nonmatching-mesh)
 
 The module _WeightedGradient.py_ contains a function that computes a weighted gradient matrix
-* [[WeightedGradient]] 
+* [WeightedGradient](https://github.com/mikaem/fenicstools/wiki/Weighted-gradient-matrix) 

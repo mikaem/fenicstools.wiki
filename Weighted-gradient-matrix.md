@@ -43,6 +43,6 @@ plot((dpdxp1-dpdxe)**2, title="Error project")
 
 The two last plots are shown here
 <p align="center">
-  <img src="https://raw.github.com/mikaem/fenicstools/master/figs/Error_wg.png" alt="Error weighted gradient"/>
+  <img src="https://raw.github.com/mikaem/fenicstools/master/figs/Error_wg.png('medium')" alt="Error weighted gradient"/>
 <img src="https://raw.github.com/mikaem/fenicstools/master/figs/Error_project.png" alt="Error project"/>
 </p>

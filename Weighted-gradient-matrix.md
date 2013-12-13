@@ -7,6 +7,8 @@ from fenicstools.WeightedGradient import weighted_gradient_matrix
 mesh = UnitSquareMesh(10, 10)
 V = FunctionSpace(mesh, "CG", 1)
 V2 = FunctionSpace(mesh, "CG", 2)
+
+# Set an exact solution
 p = interpolate(Expression("sin(x[0])*cos(x[1])"), V)
 dpdxe = interpolate(Expression("cos(x[0])*cos(x[1])"), V)
 dpdye = interpolate(Expression("-sin(x[0])*sin(x[1])"), V)

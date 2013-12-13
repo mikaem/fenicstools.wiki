@@ -1,6 +1,7 @@
 The module _WeightedGradient.py_ contains a function for computing a weighted gradient matrix.
 
-`from dolfin import *
+```python
+from dolfin import *
 from fenicstools.WeightedGradient import weighted_gradient_matrix
 
 mesh = UnitSquareMesh(10, 10)
@@ -36,4 +37,4 @@ plot(dpdxp2, title="pressure gradient on V2 from project")
 plot((dpdx-dpdxe)**2, title="Error weighted gradient")
 plot((dpdxp1-dpdxe)**2, title="Error project")
 
-`
+```

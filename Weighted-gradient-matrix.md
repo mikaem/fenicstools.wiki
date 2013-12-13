@@ -1,0 +1,1 @@
+The module _WeightedGradient.py_ contains a function for computing a weighted gradient matrix.

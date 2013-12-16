@@ -6,7 +6,6 @@ from fenicstools.WeightedGradient import weighted_gradient_matrix
 
 mesh = UnitSquareMesh(10, 10)
 V = FunctionSpace(mesh, "CG", 1)
-V2 = FunctionSpace(mesh, "CG", 2)
 
 # Set an exact solution
 p = interpolate(Expression("sin(x[0])*cos(x[1])"), V)
@@ -20,22 +19,12 @@ dpdy = Function(V)
 dpdx.vector()[:] = dP[0]*p.vector()
 dpdy.vector()[:] = dP[1]*p.vector()
 
-# Compute gradient of p on V2
-dP = weighted_gradient_matrix(mesh, (0, 1), 2) # <-- 2 for degree
-dpdx2 = Function(V2)
-dpdy2 = Function(V2)
-dpdx2.vector()[:] = dP[0]*p.vector()
-dpdy2.vector()[:] = dP[1]*p.vector()
-
 # Compute gradient using regular projection
-dpdxp1 = project(p.dx(0), V)
-dpdxp2 = project(p.dx(0), V2)
-
-# Error
-plot((dpdx-dpdxe)**2, title="Error weighted gradient")
-plot((dpdxp1-dpdxe)**2, title="Error project")
+dpdxp = project(p.dx(0), V)
+dpdyp = project(p.dx(1), V)
 
 ```
+The accuracy of the weighted gradient matrix is investigated using the following script.
 
 ```python
 from dolfin import *
@@ -110,6 +99,6 @@ show()
 
 The two last plots are shown here, the weighted gradient error on the left and project on the right.
 <p align="center">
-  <img src="https://raw.github.com/mikaem/fenicstools/master/figs/Error_wg.png" width="320" height="280" alt="Error weighted gradient"/>
-<img src="https://raw.github.com/mikaem/fenicstools/master/figs/Error_project.png" width="320" height="280" alt="Error project"/>
+  <img src="https://raw.github.com/mikaem/fenicstools/master/figs/errornormP1.png" width="320" height="280" alt="Error P1"/>
+<img src="https://raw.github.com/mikaem/fenicstools/master/figs/errornormP2.png" width="320" height="280" alt="Error P2"/>
 </p>

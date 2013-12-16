@@ -24,7 +24,7 @@ dpdxp = project(p.dx(0), V)
 dpdyp = project(p.dx(1), V)
 
 ```
-The accuracy of the weighted gradient matrix is investigated using the following script.
+The accuracy of the weighted gradient matrix is investigated using the following script that is periodic to eliminate boundary effects. 
 
 ```python
 from dolfin import *
@@ -96,8 +96,7 @@ for vel_deg in (1, 2):
 show()
 
 ```
-
-The two last plots are shown here, the weighted gradient error on the left and project on the right.
+The error plots are shown here. The regular project function reaches a whopping 4th order accuracy for this problem because of the alignment of the mesh. A skewed mesh or "crossed" type reduces the order to 2 also for the regular project function.
 <p align="center">
   <img src="https://raw.github.com/mikaem/fenicstools/master/figs/errornormP1.png" width="320" height="280" alt="Error P1"/>
 <img src="https://raw.github.com/mikaem/fenicstools/master/figs/errornormP2.png" width="320" height="280" alt="Error P2"/>

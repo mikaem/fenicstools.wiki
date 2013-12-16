@@ -50,35 +50,36 @@ class PeriodicDomain(SubDomain):
             y[1] = x[1] - 2.0
 
 constrained_domain = PeriodicDomain()
-for vel_deg in (1, 2):
+for vel_deg in (1, 2): # Loop over two degrees in FunctionSpace interpolated to
     err_reg = []
     err_wg = []
     hmin = []
-    h = []
-    for N in range(10, 100, 10):
+    for N in range(10, 100, 10): # Loop over different mesh sizes
         mesh = RectangleMesh(0, 0, 2, 2, N, N)
         Q = FunctionSpace(mesh, "CG", 1, constrained_domain=constrained_domain) 
         V = FunctionSpace(mesh, "CG", vel_deg, constrained_domain=constrained_domain)  
+        u = TrialFunction(V)
+        v = TestFunction(V)
 
         # Exact solution
         p = interpolate(Expression("sin(pi*x[0])*cos(pi*x[1])"), Q)
         dp_exact = interpolate(Expression("pi*cos(pi*x[0])*cos(pi*x[1])"), V)
         dp_exact.update()
 
-        u = TrialFunction(V)
-        v = TestFunction(V)
-
+        # Compute regular projection
         dp_regular = project(p.dx(0), V)
 
+        # Compute solution using weighted gradient matrix
         dP = weighted_gradient_matrix(mesh, 0, vel_deg, constrained_domain=constrained_domain)
         dp_wg = Function(V)
         dp_wg.vector()[:] = dP * p.vector() 
 
+        # Compute error
         err_reg.append(errornorm(dp_regular, dp_exact, degree_rise=0))
         err_wg.append(errornorm(dp_wg, dp_exact, degree_rise=0))
-        h.append(V.dim())
         hmin.append(mesh.hmin())
 
+    # Plot the errornorms
     figure()
     loglog(hmin, err_reg, 'b')
     loglog(hmin, err_wg, 'r')

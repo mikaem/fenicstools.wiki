@@ -1,4 +1,4 @@
-The module _WeightedGradient.py_ contains a function for computing a weighted gradient matrix. Using the weighted gradient matrix, the gradient of a _P1_ _Function_ may be computed very fast using merely a single matrix vector product. The gradient can be computed on a continuous Lagrange space of any degree. 
+The module [WeightedGradient.py](https://github.com/mikaem/fenicstools/blob/master/WeightedGradient.py) contains a function for computing a weighted gradient matrix. Using the weighted gradient matrix, the gradient of a _P1_ _Function_ may be computed very fast using merely a single matrix vector product. The gradient can be computed on a continuous Lagrange space of any degree. 
 
 ```python
 from dolfin import *

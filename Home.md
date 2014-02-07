@@ -3,7 +3,7 @@ Welcome to the fenicstools wiki!
 The fenicstools repository contains tools for the [FEniCS](fenicsproject.org) problem solving environment. The tools were developed originally because of an interesting problem we faced when our simulations were becoming larger on remote clusters, whereas our laptops were still relatively small. We could run simulations, but not visualize our results! With fenicstools it is possible to slice any geometry and store these slices to vtk-files. A simulation we did of cerebrospinal fluid illustrates this nicely. The simulation used 30 million elements divided up between approximately 100 compute cores, and if we stored the entire solution to a vtk-file, then it certainly required more RAM memory than available on our laptops to have a look at it. Storing the results in only certain slices of the geometry, visualization could be performed easily. The figure below shows the velocity magnitude throughout the spine:
 
 <p align="center">
-  <img src="https://raw.github.com/mikaem/fenicstools/master/figs/csf_sliced2.png" alt="CSF flow"/>
+  <img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/csf_sliced2.png" alt="CSF flow"/>
 </p>
 
 As evident from the figure data in the slice outside of the mesh is set to zero. Alternatively one may also extract data for a 3D box for some interesting part of the geometry. The data can still be dumped to vtk and visualized using, e.g., [ParaView](http://www.paraview.org). 

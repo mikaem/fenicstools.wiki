@@ -113,7 +113,7 @@ The script produces plots of convergence rate that show cubic and quadratic conv
 in $l^{\infty}$ and $l^{2}$ norms respectively.
 
 <p align="center">
-  <img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/gauss_scalar.png" width="300" height="190" alt="Error scalar"/>
-<img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/gauss_vector.png" width="300" height="190" alt="Error vector"/>
-<img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/gauss_tensor.png" width="300" height="190" alt="Error tensor"/>
+  <img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/gauss_scalar.png" width="300" height="200" alt="Error scalar"/>
+<img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/gauss_vector.png" width="300" height="200" alt="Error vector"/>
+<img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/gauss_tensor.png" width="300" height="200" alt="Error tensor"/>
 </p>

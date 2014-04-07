@@ -29,3 +29,7 @@ The module _Interpolation.py_ contains a function for interpolating between nonm
 
 The module _WeightedGradient.py_ contains a function that computes a weighted gradient matrix
 * [WeightedGradient](https://github.com/mikaem/fenicstools/wiki/Weighted-gradient-matrix) 
+
+The module _GaussDivergence.py_ contains a function that computes the divergence...
+* [GaussDivergence](https://github.com/mikaem/fenicstools/wiki/Gauss-divergence) 
+

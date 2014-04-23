@@ -30,6 +30,9 @@ The module _Interpolation.py_ contains a function for interpolating between nonm
 The module _WeightedGradient.py_ contains a function that computes a weighted gradient matrix
 * [WeightedGradient](https://github.com/mikaem/fenicstools/wiki/Weighted-gradient-matrix) 
 
-The module _GaussDivergence.py_ contains a function that computes the divergence...
+The module _GaussDivergence.py_ contains a function that computes divergence using Gauss divergence
+theorem.
 * [GaussDivergence](https://github.com/mikaem/fenicstools/wiki/Gauss-divergence) 
 
+The module _DofMapPlotter.py_ can be used to visualize maps of degrees of freedom of FE function spaces.
+* [DofMapPlotter](https://github.com/mikaem/fenicstools/wiki/DofMapPlotter) 

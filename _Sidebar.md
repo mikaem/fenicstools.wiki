@@ -15,3 +15,5 @@
 [[Weighted gradient matrix]]
 
 [[Gauss divergence]]
+
+[[DofMap plotter]]

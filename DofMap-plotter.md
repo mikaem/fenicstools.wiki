@@ -8,7 +8,7 @@ on the [FEniCS Q&A](http://fenicsproject.org/qa/questions) forum:
    `u` in the first half of `u.vector()`?
 4. Any question where the answer is a reference to `vertex_to_dof_map` or `dof_to_vertex_map`.
    
-DOLFIN's [DofMap](https://bitbucket.org/fenics-project/dolfin/src/master/dolfin/fem/DofMap.h) class is in the heart of answers to all 3 questions. Broadly speaking, the class is responsible for deciding "where" dofs of given function space are located. While dofs may coincide with mesh entities (e.g. CG1 dofs being function evaluations at mesh vertices coincide with mesh vertices) numbering of the two is different in general. `DofMapPlotter` highlights the difference between these numberings by letting user plot the mesh entity numbering alongside the dof numbering.
+DOLFIN's [DofMap](https://bitbucket.org/fenics-project/dolfin/src/master/dolfin/fem/DofMap.h) class is at the heart of answers to all these questions. Broadly speaking, the class is responsible for deciding "where" dofs of given function space are located. While dofs may coincide with mesh entities (e.g. CG1 dofs being function evaluations at mesh vertices coincide with mesh vertices) numbering of the two is different in general. `DofMapPlotter` highlights the difference between these numberings by letting user plot the mesh entity numbering alongside the dof numbering.
 
 The following code illustrates how `DofMapPlotter` can be used to answer question 1.
 ```python

@@ -20,7 +20,7 @@ dmp.plot()
 dmp.show()
 ```
 Pressing **C**, **E**, **v** with mouse hoovering over cells 0 and 1 and **d** with mouse over cell 40 and 41 will light
-up cell and edge indices for all cells and edges of the mesh and vertex and dof indices in cells 0, 1 and
+up cell and edge indices for the entire mesh and vertex and dof indices in cells 0, 1 and
 40, 41 respectively. Thus we see that first mesh vertex is located at [0, 0] while the first dof is located
 at [0, 1]. The assignement `u.vector[0]` thus modifies the function's value at [0, 1].
 

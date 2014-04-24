@@ -16,4 +16,4 @@
 
 [[Gauss divergence]]
 
-[[DofMapPlotter]](https://github.com/mikaem/fenicstools/wiki/DofMapPlotter)
+[[DofMap Plotter]]

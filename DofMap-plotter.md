@@ -19,7 +19,7 @@ dmp = DofMapPlotter(V)
 dmp.plot()
 dmp.show()
 ```
-Pressing **C**, **E**, **v** with mouse hoovering over cells 0 and 1 and **d** with mouse over cell 40 and 41 will light
+Pressing **C**, **E**, **v** with mouse hovering over cells 0 and 1 and **d** with mouse over cell 40 and 41 will light
 up cell and edge indices for the entire mesh and vertex and dof indices in cells 0, 1 and
 40, 41 respectively. Thus we see that first mesh vertex is located at [0, 0] while the first dof is located
 at [0, 1]. The assignement `u.vector[0]` thus modifies the function's value at [0, 1].
@@ -42,16 +42,44 @@ up first half of `u.vector()`.
 
 ![CG1 vector](https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/vector_cg.png)
 
-Further use of `DofMapPlotter` is shown in [demo_DofMapPlotter.py](https://github.com/mikaem/fenicstools/blob/master/demo/demo_DofMapPlotter.py).
-  
-Final word of warning. Unlike other tools from fenicstools collection, `DofMapPlotter` is not written for
-performance. Combining complex function spaces with large meshes can result in significant times required
-to render the plot.
+To conclude the showcase of `DofMapPlotter`, we explore dofs of a *MixedFunctionSpace* constructed from 
+Taylor-Hood P2-P1 elements.
+```python
+from dolfin import *
+from fenicstools import DofMapPlotter
 
-####Happy dofmap-plotting!####
+domain = Rectangle(-1, -1, 1, 1)
+mesh = Mesh(domain, 3)
 
+V = VectorFunctionSpace(mesh, 'CG', 2)
+Q = FunctionSpace(mesh, 'CG', 1)
+M = MixedFunctionSpace([V, Q])
+
+dmp = DofMapPlotter(M)
+dmp.plot()       # All dofs of M
+dmp.plot(sub=0)  # Dofs of M that belong to V
+dmp.plot(sub=1)  # Dofs of M that belong to Q
+dmp.show()
+``` 
+The first call to `dmp.plot` has no arguments and will give us all degrees of freedom of M. Thus we see
+dofs clustering at vertices, for both CG2 and CG1 finite elements have dofs there. 
+<p align="center">
+  <img src="https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/TH_all.png" width="640" height="640" alt="TH_all"/>
+</p>
+Calling `dmp.plot` with `sub` argument we can get dofs of subspaces of `M`. In our case the first subspace
+is the *VectorFunctionSpace* (the dofs come in tuples) while the second subspace is *FunctionSpace* and so
+we get single dofs.
+<p align="center">
+  <img src="https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/TH_0.png" width="320" height="320" alt="TH_0"/>
+  <img src="https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/TH_1.png" width="320" height="320" alt="TH_1"/>
+</p>
+
+Further use of `DofMapPlotter` is shown in [demo_DofMapPlotter.py](https://github.com/mikaem/fenicstools/blob/master/demo/demo_DofMapPlotter.py). Final word of warning. Unlike other tools from fenicstools collection, `DofMapPlotter` is not written for performance. Combining complex function spaces with large meshes can result in significant times required to render the plot.
+
+<p align="center"><strong>Happy dofmap-plotting!</strong></p>
 
 <p align="center">
-  <img src="https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/p0.png" width="400" height="400" alt="0parallel_CR_DG0_CG1"/>
-<img src="https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/p1.png" width="400" height="400" alt="1parallel_CR_DG0_CG1"/>
+  <img src="https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/p0.png" width="320" height="320" alt="0parallel_CR_DG0_CG1"/>
+<img src="https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/p1.png" width="320" height="320" alt="1parallel_CR_DG0_CG1"/>
+<p align="center">DofMapPlotter running in parallel with <a href="http://xkcd.com/">xkcd</a> mode enabled.</p>
 </p>

@@ -35,4 +35,4 @@ theorem.
 * [GaussDivergence](https://github.com/mikaem/fenicstools/wiki/Gauss-divergence) 
 
 The module _DofMapPlotter.py_ can be used to visualize maps of degrees of freedom of FE function spaces.
-* [DofMap Plotter](https://github.com/mikaem/fenicstools/wiki/DofMapPlotter) 
+* [DofMap Plotter](https://github.com/mikaem/fenicstools/wiki/DofMap-Plotter) 

@@ -61,7 +61,7 @@ dmp.plot(sub=0)  # Dofs of M that belong to V
 dmp.plot(sub=1)  # Dofs of M that belong to Q
 dmp.show()
 ``` 
-The first call to `dmp.plot` has no arguments and will give us all degrees of freedom of M. Thus we see
+The first call to `dmp.plot` has no arguments and will give us all degrees of freedom of `M`. Thus we see
 dofs clustering at vertices, for both CG2 and CG1 finite elements have dofs there. 
 <p align="center">
   <img src="https://github.com/MiroK/fenicstools/raw/dofmapplot/fenicstools/dofmapplotter/img/TH_all.png" width="640" height="640" alt="TH_all"/>

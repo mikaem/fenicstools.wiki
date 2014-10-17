@@ -97,7 +97,7 @@ for vel_deg in (1, 2): # Loop over two degrees in FunctionSpace interpolated to
 show()
 
 ```
-The error plots are shown below. The regular project function reaches a whopping 4th order accuracy for this problem on P1 elements because of the regular size and alignment of the mesh. A skewed mesh or "crossed" type reduces the order to 2 also for the regular project function.
+The error plots are shown below. Due to superconvergence the regular project function reaches a whopping 4th order accuracy for this problem on P1 elements because of the regular size and alignment of the mesh. A skewed mesh or "crossed" type reduces the order to 2 also for the regular project function.
 <p align="center">
   <img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/errornormP1.png" width="320" height="213" alt="Error P1"/>
 <img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/errornormP2.png" width="320" height="213" alt="Error P2"/>

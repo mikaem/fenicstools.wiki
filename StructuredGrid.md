@@ -22,13 +22,13 @@ sl.toh5(0, 1, 'dump_scalar.h5')           # dump first snapshot to HDF5 format
 Opening the file "dump_scalar.vtk" in [ParaView](http://www.paraview.org) it can be plotted as shown here:
 
 <p align="center">
-  <img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/cube_wired.png" alt="Cube from StructuredGrid"/>
+  <img src="https://www.dropbox.com/s/bkn9v43y8vhurti/cube_wired.png?dl=1" alt="Cube from StructuredGrid"/>
 </p>
 
 The HDF5 format can be used by [Voluviz](http://rapporter.ffi.no/rapporter/2002/03449.pdf) - a 3D volume visualization software developed at the [Norwegian Defence Research Establishment](http://www.ffi.no). Voluviz is a direct volume rendering application based on SGI's OpenGL Volumizer 2 and OpenGL. A snapshot of the sphere represented by the `Function s0` in "dump_scalar.h5" is shown here with a subset:
 
 <p align="center">
-  <img src="https://raw.github.com/wiki/mikaem/fenicstools/figs/cube_voluviz.jpg" alt="Cube from Voluviz"/>
+  <img src="https://www.dropbox.com/s/7x6kx5u32ndkgln/cube_voluviz.jpg?dl=1" alt="Cube from Voluviz"/>
 </p>
 
 By default the `StructuredGrid` class uses the regular `Probes`. To set the class to use `StatisticsProbes` instead one has to supply the keyword

@@ -22,7 +22,7 @@ With the function `interpolate_nonmatching_mesh_any` it is possible to interpola
 
     assert numpy.allclose(u2.vector().array(), u3.vector().array())
 ```
-The interpolation function may also be used to interpolate between meshes of different dimensions. To illustrate, this code interpolates from a function in 3D to a 2D slice through the center of the 3D domain
+The interpolation function may also be used to interpolate between meshes of different dimensions. To illustrate, this code interpolates from a function in 3D to a 2D slice through the center (at z=0.5) of the 3D domain
 ```python
     mesh1 = UnitCubeMesh(12, 12, 12)
     V1 = FunctionSpace(mesh1, "Nedelec 1st kind H(curl)", 2)

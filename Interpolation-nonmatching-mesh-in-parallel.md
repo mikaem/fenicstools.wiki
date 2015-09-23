@@ -22,3 +22,26 @@ With the function `interpolate_nonmatching_mesh_any` it is possible to interpola
 
     assert numpy.allclose(u2.vector().array(), u3.vector().array())
 ```
+The interpolation function may also be used to interpolate between meshes of different dimensions. To illustrate, this code interpolates from a function in 3D to a 2D slice through the center of the 3D domain
+```python
+    mesh1 = UnitCubeMesh(12, 12, 12)
+    V1 = FunctionSpace(mesh1, "Nedelec 1st kind H(curl)", 2)
+    f = Expression(("sin(x[0]*pi)", "cos(x[1]*pi)", "x[2]"))
+    u1 = interpolate_nonmatching_mesh_any(f, V1)
+
+    # Create a 2D unit square mesh from the boundary of mesh1
+    mesh2 = BoundaryMesh(mesh1, "exterior")
+    side = CellFunction("size_t", mesh2, 0)
+    AutoSubDomain(lambda x: x[2] < 1e-8).mark(side, 1)
+    mesh3 = SubMesh(mesh2, side, 1)
+    x = mesh3.coordinates()
+    x[:, 2] += 0.5
+
+    # Interpolate from the 3D Function to the 2D Function
+    V2 = FunctionSpace(mesh3, "Nedelec 1st kind H(curl)", 2)
+    u2 = interpolate_nonmatching_mesh_any(u1, V2)
+
+    plot(u1)
+    plot(u2)
+    interactive()
+```

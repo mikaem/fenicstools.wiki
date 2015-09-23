@@ -43,7 +43,6 @@ The interpolation function may also be used to interpolate between meshes of dif
 
     plot(u1)
     plot(u2)
-    interactive()
 ```
 <p align="center">
   <img src="https://www.dropbox.com/s/r537jxkgo7kz3kv/Nedelec3D.png?dl=1" alt="3D Function"/>

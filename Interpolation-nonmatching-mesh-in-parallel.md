@@ -1,7 +1,7 @@
-python```
-
+With the function `interpolate_nonmatching_mesh_any` it is possible to interpolate from a Function on one mesh to a Function of the same space, but on a different mesh. An example for a Nedelec element is shown below.
+```python
     from dolfin import *
-    from fenicstools import interpolate_nonmatching_mesh_any, interpolate_nonmatching_mesh
+    from fenicstools import interpolate_nonmatching_mesh_any
     import numpy
 
     # Create two different meshes on the same domain

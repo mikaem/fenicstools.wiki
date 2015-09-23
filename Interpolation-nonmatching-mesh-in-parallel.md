@@ -22,7 +22,7 @@ With the function `interpolate_nonmatching_mesh_any` it is possible to interpola
 
     assert numpy.allclose(u2.vector().array(), u3.vector().array())
 ```
-For Lagrange spaces this type of interpolation is possible to perform with dolfin's `LagrangeInterpolator` class. For special elements this is currently the only possible option.
+For Lagrange spaces this type of interpolation is possible to perform with dolfin's `LagrangeInterpolator` class. For special elements, like Nedelec, there is currently no other possible option than the one provided here.
 
 The interpolation function may also be used to interpolate between meshes of different dimensions. To illustrate, this code interpolates from a function in 3D to a 2D slice through the center (at z=0.5) of the 3D domain. Note that this second example does not work in parallel because the dolfin Function SubMesh does not work in parallel.
 ```python

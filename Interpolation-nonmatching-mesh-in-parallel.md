@@ -1,21 +1,24 @@
-from dolfin import *
-from fenicstools import interpolate_nonmatching_mesh_any
-import numpy
+python```
 
-# Create two different meshes on the same domain
-mesh1 = UnitSquareMesh(2, 2)
-mesh2 = UnitSquareMesh(4, 4)
+    from dolfin import *
+    from fenicstools import interpolate_nonmatching_mesh_any, interpolate_nonmatching_mesh
+    import numpy
 
-V1 = FunctionSpace(mesh1, "Nedelec 1st kind H(curl)", 2)
-V2 = FunctionSpace(mesh2, "Nedelec 1st kind H(curl)", 2)
+    # Create two different meshes on the same domain
+    mesh1 = UnitSquareMesh(2, 2)
+    mesh2 = UnitSquareMesh(4, 4)
 
-f = Expression(("x[0]", "x[1]"))
-u1 = interpolate_nonmatching_mesh_any(f, V1)
+    V1 = FunctionSpace(mesh1, "Nedelec 1st kind H(curl)", 2)
+    V2 = FunctionSpace(mesh2, "Nedelec 1st kind H(curl)", 2)
 
-# Interpolate to nonmatching mesh
-u2 = interpolate_nonmatching_mesh_any(u1, V2)
+    f = Expression(("x[0]", "x[1]"))
+    u1 = interpolate_nonmatching_mesh_any(f, V1)
 
-# Validation
-u3 = interpolate_nonmatching_mesh_any(f, V2)
+    # Interpolate to nonmatching mesh
+    u2 = interpolate_nonmatching_mesh_any(u1, V2)
 
-assert numpy.allclose(u2.vector().array(), u3.vector().array())
+    # Validation
+    u3 = interpolate_nonmatching_mesh_any(f, V2)
+
+    assert numpy.allclose(u2.vector().array(), u3.vector().array())
+```

@@ -1,4 +1,4 @@
-With the function `interpolate_nonmatching_mesh_any` it is possible to interpolate from a Function on one mesh to a Function of the same space, but on a different mesh. An example for a Nedelec element is shown below.
+With the function `interpolate_nonmatching_mesh_any` it is possible to interpolate from a Function of any space on one mesh to a Function of any space on a different mesh. An example for a Nedelec element is shown below.
 ```python
     from dolfin import *
     from fenicstools import interpolate_nonmatching_mesh_any
@@ -22,7 +22,7 @@ With the function `interpolate_nonmatching_mesh_any` it is possible to interpola
 
     assert numpy.allclose(u2.vector().array(), u3.vector().array())
 ```
-For Lagrange spaces this type of interpolation is possible to perform with dolfin's `LagrangeInterpolator` class. For special elements, like Nedelec, there is currently no other possible option than the one provided here.
+For Lagrange spaces this type of interpolation is possible to perform with dolfin's `LagrangeInterpolator` class. For special elements, like Nedelec, there is currently no other possible option than the one provided here. Note that for `interpolate_nonmatching_mesh_any` to work, the `evaluate_dofs` function must be implemented for the space interpolating from. This means that for now the function will not work for enriched elements like the bubble.
 
 The interpolation function may also be used to interpolate between meshes of different dimensions. To illustrate, this code interpolates from a function in 3D to a 2D slice through the center (at z=0.5) of the 3D domain. Note that this second example does not work in parallel because the dolfin Function SubMesh does not work in parallel. However, this is only a limitation of the SubMesh and not the interpolation routine. 
 ```python

@@ -47,9 +47,8 @@ The interpolation function may also be used to interpolate between meshes of dif
     plot(u2)
 ```
 <p align="center">
-  <img src="https://www.dropbox.com/s/r537jxkgo7kz3kv/Nedelec3D.png?dl=1" alt="3D Function"/>
+  <img src="https://rawgit.com/mikaem/fenicstools/master/figs/Nedelec3D.png" alt="3D Function"/>
 </p>
 <p align="center">
-  <img src="https://www.dropbox.com/s/39jik3p27wl4238/Nedelec2D.png?dl=1" alt="2D slice through 3D Function"/>
+  <img src="https://rawgit.com/mikaem/fenicstools/master/figs/Nedelec2D.png" alt="2D slice through 3D Function"/>
 </p>
-

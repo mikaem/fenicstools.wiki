@@ -99,6 +99,6 @@ show()
 ```
 The error plots are shown below. Due to superconvergence the regular project function reaches a whopping 4th order accuracy for this problem on P1 elements because of the regular size and alignment of the mesh. A skewed mesh or "crossed" type reduces the order to 2 also for the regular project function.
 <p align="center">
-  <img src="https://www.dropbox.com/s/4g1z50lz9y1oulw/errornormP1.png?dl=1" width="320" height="213" alt="Error P1"/>
-<img src="https://www.dropbox.com/s/az1lqyyjdhch1tq/errornormP2.png?dl=1" width="320" height="213" alt="Error P2"/>
+  <img src="https://rawgit.com/mikaem/fenicstools/master/figs/errornormP1.png" width="320" height="213" alt="Error P1"/>
+<img src="https://rawgit.com/mikaem/fenicstools/master/figs/errornormP2.png" width="320" height="213" alt="Error P2"/>
 </p>

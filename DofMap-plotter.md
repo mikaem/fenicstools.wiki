@@ -25,7 +25,7 @@ up cell and edge indices for the entire mesh and vertex and dof indices in cells
 40, 41 respectively. Thus we see that first mesh vertex is located at [0, 0] while the first dof is located
 at [0, 1]. The assignement `u.vector[0]` thus modifies the function's value at [0, 1].
 
-![CG1 scalar](https://www.dropbox.com/s/g3t3ovhqi47knbu/cg.png?dl=1)
+![CG1 scalar](https://rawgit.com/mikaem/fenicstools/master/figs/cg.png)
 
 To answer question 3 with `DofMapPlotter` run
 ```python
@@ -41,7 +41,7 @@ Pressing **D** with mouse in the figure results in the plot showing degrees of f
 component of the vector function space. We see that they are only even numbers, so they don't make
 up first half of `u.vector()`.
 
-![CG1 vector](https://www.dropbox.com/s/4fq2djeiu4t513e/vector_cg.png?dl=1)
+![CG1 vector](https://rawgit.com/mikaem/fenicstools/master/figs/vector_cg.png)
 
 To conclude the showcase of `DofMapPlotter`, we explore dofs of a *MixedFunctionSpace* constructed from 
 Taylor-Hood P2-P1 elements.
@@ -65,14 +65,14 @@ dmp.show()
 The first call to `dmp.plot` has no arguments and will give us all degrees of freedom of `M`. Thus we see
 dofs clustering at vertices, for both CG2 and CG1 finite elements have dofs there. 
 <p align="center">
-  <img src="https://www.dropbox.com/s/098dvfdknijjlje/TH_all.png?dl=1" width="640" height="640" alt="TH_all"/>
+  <img src="https://rawgit.com/mikaem/fenicstools/master/figs/TH_all.png" width="640" height="640" alt="TH_all"/>
 </p>
 Calling `dmp.plot` with `sub` argument we can get dofs of subspaces of `M`. In our case the first subspace
 is the *VectorFunctionSpace* (the dofs come in tuples) while the second subspace is *FunctionSpace* and so
 we get single dofs.
 <p align="center">
-  <img src="https://www.dropbox.com/s/fo10ip3mt5oe8ad/TH_0.png?dl=1" width="320" height="320" alt="TH_0"/>
-  <img src="https://www.dropbox.com/s/kpd35izhl4l3pa6/TH_1.png?dl=1" width="320" height="320" alt="TH_1"/>
+  <img src="https://rawgit.com/mikaem/fenicstools/master/figs/TH_0.png" width="320" height="320" alt="TH_0"/>
+  <img src="https://rawgit.com/mikaem/fenicstools/master/figs/TH_1.png" width="320" height="320" alt="TH_1"/>
 </p>
 
 Further use of `DofMapPlotter` is shown in [demo_DofMapPlotter.py](https://github.com/mikaem/fenicstools/blob/master/demo/demo_DofMapPlotter.py). Final word of warning. Unlike other tools from fenicstools collection, `DofMapPlotter` is not written for performance. Combining complex function spaces with large meshes can result in significant times required to render the plot.
@@ -80,7 +80,7 @@ Further use of `DofMapPlotter` is shown in [demo_DofMapPlotter.py](https://githu
 <p align="center"><strong>Happy dofmap-plotting!</strong></p>
 
 <p align="center">
-  <img src="https://www.dropbox.com/s/2qb2rzpl2xtjbrq/p0.png?dl=1" width="320" height="320" alt="0parallel_CR_DG0_CG1"/>
-<img src="https://www.dropbox.com/s/6ongoa8t76d0zo8/p1.png?dl=1" width="320" height="320" alt="1parallel_CR_DG0_CG1"/>
+  <img src="https://rawgit.com/mikaem/fenicstools/master/figs/p0.png" width="320" height="320" alt="0parallel_CR_DG0_CG1"/>
+<img src="https://rawgit.com/mikaem/fenicstools/master/figs/p1.png" width="320" height="320" alt="1parallel_CR_DG0_CG1"/>
 <p align="center">DofMapPlotter running in parallel with <a href="http://xkcd.com/">xkcd</a> mode enabled.</p>
 </p>

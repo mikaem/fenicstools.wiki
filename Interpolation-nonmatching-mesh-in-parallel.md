@@ -11,7 +11,7 @@ With the function `interpolate_nonmatching_mesh_any` it is possible to interpola
     V1 = FunctionSpace(mesh1, "Nedelec 1st kind H(curl)", 2)
     V2 = FunctionSpace(mesh2, "Nedelec 1st kind H(curl)", 2)
 
-    f = Expression(("x[0]", "x[1]"))
+    f = Expression(("x[0]", "x[1]"), degree=1)
     u1 = interpolate_nonmatching_mesh_any(f, V1)
 
     # Interpolate to nonmatching mesh
@@ -20,7 +20,7 @@ With the function `interpolate_nonmatching_mesh_any` it is possible to interpola
     # Validation
     u3 = interpolate_nonmatching_mesh_any(f, V2)
 
-    assert numpy.allclose(u2.vector().array(), u3.vector().array())
+    assert numpy.allclose(u2.vector().get_local(), u3.vector().get_local())
 ```
 For Lagrange spaces this type of interpolation is possible to perform in parallel with dolfin's `LagrangeInterpolator` class. For special elements, like Nedelec, there is currently no other possible option than the one provided here. Note that for `interpolate_nonmatching_mesh_any` to work, the `evaluate_dofs` function must be implemented for the space interpolating from. This means that for now the function will not work for enriched elements like the bubble.
 
